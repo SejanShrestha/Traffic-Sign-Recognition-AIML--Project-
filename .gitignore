@@ -1,0 +1,11 @@
+#Datasets
+Datasets/
+
+#environment
+venv/
+
+#Evaluation Graphs
+graphs/
+
+#Trained model
+model/
