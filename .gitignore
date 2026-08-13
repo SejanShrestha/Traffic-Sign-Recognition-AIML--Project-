@@ -9,3 +9,6 @@ graphs/
 
 #Trained model
 model/
+
+# macOS
+.DS_Store
